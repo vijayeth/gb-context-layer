@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# uv / virtualenv
+.venv/
+.python-version
+
+# Distribution
+build/
+dist/
+*.whl
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local gb data (in case anyone runs gb in this repo)
+.gb/
+
+# ContextPool MCP server local memory store
+ContextPool/
+
+# Env
+.env
+.env.local
+
+ContextPool
